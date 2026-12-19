@@ -1,0 +1,158 @@
+{
+  "raw_train": 120000,
+  "raw_test": 7600,
+  "train": 107864,
+  "dev": 11985,
+  "test": 7590,
+  "train_full": 119849,
+  "train_dupes": 151,
+  "test_dupes": 0,
+  "overlap": 10,
+  "conflicting_train": 22,
+  "conflicting_test": 0,
+  "best": "Logistic Regression",
+  "accuracy": 0.919631093544137,
+  "macro_f1": 0.9194620040569256,
+  "correct": 6980,
+  "dev_scores": [
+    {
+      "model": "Logistic Regression",
+      "accuracy": 0.9170629954109303,
+      "macro_f1": 0.9168455443963714
+    },
+    {
+      "model": "Multinomial Naive Bayes",
+      "accuracy": 0.9042970379641219,
+      "macro_f1": 0.9039098701181935
+    },
+    {
+      "model": "Majority baseline",
+      "accuracy": 0.2501460158531498,
+      "macro_f1": 0.1000467196155643
+    }
+  ],
+  "classes": [
+    "World",
+    "Sports",
+    "Business",
+    "Sci/Tech"
+  ],
+  "class_metrics": [
+    {
+      "category": "World",
+      "precision": 0.9330453563714903,
+      "recall": 0.909952606635071,
+      "f1-score": 0.9213543055185284,
+      "support": 1899.0
+    },
+    {
+      "category": "Sports",
+      "precision": 0.9542886492039034,
+      "recall": 0.9794412229836584,
+      "f1-score": 0.9667013527575442,
+      "support": 1897.0
+    },
+    {
+      "category": "Business",
+      "precision": 0.8954108858057631,
+      "recall": 0.8840885142255005,
+      "f1-score": 0.8897136797454931,
+      "support": 1898.0
+    },
+    {
+      "category": "Sci/Tech",
+      "precision": 0.8951486697965572,
+      "recall": 0.9050632911392406,
+      "f1-score": 0.9000786782061369,
+      "support": 1896.0
+    }
+  ],
+  "cm": [
+    [
+      1728,
+      51,
+      73,
+      47
+    ],
+    [
+      21,
+      1858,
+      11,
+      7
+    ],
+    [
+      56,
+      17,
+      1678,
+      147
+    ],
+    [
+      47,
+      21,
+      112,
+      1716
+    ]
+  ],
+  "largest_error": [
+    "Business",
+    "Sci/Tech",
+    147
+  ],
+  "examples": [
+    {
+      "expected": "World",
+      "text": "Diplomats met in Geneva to negotiate a ceasefire and reopen border crossings.",
+      "prediction": "World"
+    },
+    {
+      "expected": "Sports",
+      "text": "The basketball team won the championship after scoring in the final seconds.",
+      "prediction": "Sports"
+    },
+    {
+      "expected": "Business",
+      "text": "The company reported higher quarterly revenue as investors watched its shares rise.",
+      "prediction": "Business"
+    },
+    {
+      "expected": "Sci/Tech",
+      "text": "Engineers developed a new processor architecture that improves computer power efficiency.",
+      "prediction": "Sci/Tech"
+    }
+  ],
+  "checksums": {
+    "train.csv": "b1a00f826fdfbd249f79597b59e1dc12",
+    "test.csv": "d52ea96a97a2d943681189a97654912d"
+  },
+  "stress_test": [
+    {
+      "input": "Headline + description",
+      "accuracy": 0.919631093544137,
+      "macro_f1": 0.9194620040569256,
+      "same_prediction_rate": 1.0,
+      "accuracy_change_pp": 0.0
+    },
+    {
+      "input": "Headline only",
+      "accuracy": 0.813965744400527,
+      "macro_f1": 0.8139130045142479,
+      "same_prediction_rate": 0.8393939393939394,
+      "accuracy_change_pp": -10.566534914360993
+    },
+    {
+      "input": "Description only",
+      "accuracy": 0.9075098814229249,
+      "macro_f1": 0.9073332719706613,
+      "same_prediction_rate": 0.969433465085639,
+      "accuracy_change_pp": -1.2121212121212088
+    },
+    {
+      "input": "Uppercase and extra spaces",
+      "accuracy": 0.919631093544137,
+      "macro_f1": 0.9194620040569256,
+      "same_prediction_rate": 1.0,
+      "accuracy_change_pp": 0.0
+    }
+  ],
+  "audit_rerun": "Exact reproduction of selected model, accuracy, macro F1 and confusion matrix"
+}
